@@ -1,5 +1,6 @@
 # Dog Vs Gym Project
 
+
 ## Table of contents
 1. [The project](#The-Project)
 2. [Aims of the project](#Aims-of-the-project)
