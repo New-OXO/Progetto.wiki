@@ -12,11 +12,11 @@
 
 
 ## The project
-Il videogioco consiste nel comandare un bassotto che avanza automaticamente nel percorso durante tutto il gioco, le uniche direzioni che si possono comandare sono il movimento a destra ed a sinistra. Lo scopo del gioco è cercare di mangiare più hotdog possibili in modo da sopravvivere alle ore di palestra. Per distruggere un ostacolo il bassotto deve avere una dimensioni pari o maggiore al punteggio che è contrassegnato sull'ostacolo stesso, se la dimensione invece è minore del punteggio il gioco finisce.    
+The video game consists in controlling a dachshund that automatically advances in the path during the whole game, the only directions that can be controlled are the movement to the right and to the left. The aim of the game is to try to eat as many hot dogs as possible in order to survive the hours of the gym. To destroy an obstacle the dachshund must have a size equal to or greater than the score that is marked on the obstacle itself, if the size is less than the score the game ends.   
 
 
 ## Aims of the project
-Abbiamo deciso di utilizzare Javascript in modo tale che il videogioco fosse multipiattaforma ed accessibile a tutti mediante un collegamento internet.    
+We decided to use Javascript in such a way that the video game was cross-platform and accessible to everyone through an internet connection.
 
 
 ## The team
@@ -57,11 +57,11 @@ During this experience we have expanded our knowledge of JavaScript and we have 
 
 
 ## FAQ
-- Come faccio a guadagnare punti?  
-Mangiando gli hotdog che faranno aumentare il punteggio di un numero compreso tra 1 e 10 punti.    
+- How do i earn points? 
+Eating the hotdogs that will increase the score by a number between 1 and 10 points.   
 
-- Quando si perde?  
-Quando si va incontro ad un ostacolo che ha più ore di palestra rispetto al punteggio totale del bassotto.    
+- When is it lost?
+When you run into an obstacle that has more gym hours than the Dachshund's total score.  
 
-- Come si vince?  
-Il gioco non ha una condizione di vittoria.
+- How do you win? 
+The game does not have a win condition.
