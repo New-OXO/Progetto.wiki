@@ -39,17 +39,17 @@ The original PoseNet model was ported to TensorFlow.js by Dan Oved.
 
 
 ## The development of the project
-La nostra prima idea è stata quella di realizzare un gioco molto simile ad un Arcade in cui il giocatore deve cercare di sopravvivere ed aumentare il suo punteggio in modo da superare degli ostacoli. Alla fine abbiamo deciso il tema del gioco, mettere come giocatore un bassotto, come ostacoli delle ore di palestra da superare e degli hotdog come metodo per guadagnare punti.  
+Our first idea was to make a game very similar to an Arcade in which the player must try to survive and increase his score in order to overcome obstacles. In the end we decided on the theme of the game, putting a dachshund as a player, as obstacles of the gym hours to overcome and hotdogs as a method to earn points. 
 ![icon](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/icon.png)  
 
-La prima cosa che abbiamo deciso è stato l'utilizzo della tecnologia. Abbiamo scelto di utilizzare Javascript e Posenet.
-Il primo step è stato quello di documentarci sul linguaggio e sull'algoritmo per la rilevazione delle posizioni.  
+The first thing we decided was to use technology. We have chosen to use Javascript and Posenet.
+The first step was to read up on the language and algorithm for detecting positions.
 
-Durante la prima settimana abbiamo deciso di concentrarci maggiormente sull'efficienza e completezza del codice, arrivando a questo risultato:  
+During the first week we decided to focus more on the efficiency and completeness of the code, arriving at this result:
 ![first_dev_img](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/first_idea.png)    
 
-Durante la seconda settima ci siamo concentrati maggiormente sulla creazione delle texture e sulla ricerca di effetti sonori e musiche.
-Verso la fine della settimana abbiamo completato i test del videogioco completo e siamo arrivati a questo risultato:  
+During the second week we focused more on creating textures and researching sound effects and music.
+Towards the end of the week we completed testing the full video game and came up with this result:
     
 
 ## What have we learned?
