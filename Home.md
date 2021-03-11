@@ -20,7 +20,7 @@ Abbiamo deciso di utilizzare Javascript in modo tale che il videogioco fosse mul
 
 
 ## The team
-Essendo il nostro team molto omogeneo e che il punto di forza di ciascuno era la programmazione, ogni membro ha svolto dei compiti riguardanti tutti i ruoli.    
+Being our team very homogeneous and that the strength of each was the programming, each member carried out tasks concerning all the roles.  
 
 
 ## Technologies
