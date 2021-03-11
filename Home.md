@@ -27,11 +27,13 @@ Essendo il nostro team molto omogeneo e che il punto di forza di ciascuno era la
 
 ### p5.js
 ![p5.js icon](https://p5js.org/assets/img/p5js.svg)  
-p5.js is a JavaScript library for creative coding, with a focus on making coding accessible and inclusive for artists, designers, educators, beginners, and anyone else! p5.js is free, open-source and the tools to learn it's accessible to everyone.  
+p5.js is a JavaScript library with a focus on making coding accessible and inclusive for artists, designer, beginner, ...  
+p5.js is free, open-source and the tools to learn it's accessible to everyone.
+It can also be used without an Internet connection by downloading the source code from the official website.  
 
 ### Posenet
 ![Posenet gif](https://raw.githubusercontent.com/tensorflow/tfjs-models/master/posenet/demos/camera.gif)  
-PoseNet is a machine learning model that allows for Real-time Human Pose Estimation.
+PoseNet is an algorithm model that allows for Real-time Human Pose Estimation.
 PoseNet can be used to estimate either a single pose or multiple poses, meaning there is a version of the algorithm that can detect only one person in an image/video and one version that can detect multiple persons in an image/video.
 The original PoseNet model was ported to TensorFlow.js by Dan Oved.    
 
@@ -51,7 +53,7 @@ Verso la fine della settimana abbiamo completato i test del videogioco completo 
     
 
 ## What have we learned?
-Durante questa esperienza abbiamo ampliato le nostre conoscenze di Javascript ed abbiamo imparato a gestire un progetto software abbastanza complesso.    
+During this experience we have expanded our knowledge of JavaScript and we have learned to manage a fairly complex software project.    
 
 
 ## FAQ
