@@ -57,8 +57,11 @@ During the first week we decided to focus more on the efficiency and completenes
 ![first_dev_img](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/first_idea.png)    
 
 During the second week we focused more on creating textures and researching sound effects and music.
-Towards the end of the week we completed testing the full video game and came up with this result:
-    
+Towards the end of the week we completed testing the full video game and came up with this result:  
+![img1](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/final-dev-img.png)  
+![img2](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/game%20over.png)  
+[This is the url game.](new-oxo.duckdns.org)
+  
 
 ## What have we learned?
 During this experience we have expanded our knowledge of JavaScript and we have learned to manage a fairly complex software project.    
