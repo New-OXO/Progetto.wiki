@@ -60,12 +60,14 @@ During the second week we focused more on creating textures and researching soun
 Towards the end of the week we completed testing the full video game and came up with this result:  
 ![img1](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/final-dev-img.png)  
 ![img2](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/game%20over.png)  
-[This is the url game.](new-oxo.duckdns.org)
+This is the url of the game: new-oxo.duckdns.org  
   
 
 ## What have we learned?
-During this experience we have expanded our knowledge of JavaScript and we have learned to manage a fairly complex software project.    
-
+During this experience we have expanded our knowledge of JavaScript and we have learned how to manage a fairly complex software project.  
+We also learned how to develop a video game with all its features, also acquiring some more knowledge in addition to programming.  
+And of course we have also improved the ability to work as a team.  
+  
 
 ## FAQ
 - How do I earn points? 
