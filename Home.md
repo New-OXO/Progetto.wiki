@@ -25,7 +25,7 @@ A special thanks to:
 
 ## Aims of the project
 We decided to use Javascript in such a way that the video game was cross-platform and accessible to everyone through an internet connection.
-
+We thought to bring the game within the limits of stability, so that the player has to move to make the dachshund move in order to avoid obstacles.
 
 ## The team
 Being our team very homogeneous and that the strength of each was the programming, each member carried out tasks concerning all the roles.  
