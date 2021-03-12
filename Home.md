@@ -18,6 +18,8 @@ A special thanks to:
 ![IIT_icon](https://upload.wikimedia.org/wikipedia/it/b/bf/Iit_official_logo.png)  
 -Associazione Italiana Sclerosi multipla  
 ![AISM_icon](https://www.aism.it/sites/default/files/logo_new.png)  
+-Wondertech  
+![Wondertech_icon](http://www.wondertechweb.com/images/WONDERTECH_Logo_grande_trasp.png)  
   
 
 
