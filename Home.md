@@ -12,7 +12,13 @@
 
 
 ## The project
-The video game consists in controlling a dachshund that automatically advances in the path during the whole game, the only directions that can be controlled are the movement to the right and to the left. The aim of the game is to try to eat as many hot dogs as possible in order to survive the hours of the gym. To destroy an obstacle the dachshund must have a size equal to or greater than the score that is marked on the obstacle itself, if the size is less than the score the game ends.   
+The video game consists in controlling a dachshund that automatically advances in the path during the whole game, the only directions that can be controlled are the movement to the right and to the left. The aim of the game is to try to eat as many hot dogs as possible in order to survive the hours of the gym. To destroy an obstacle the dachshund must have a size equal to or greater than the score that is marked on the obstacle itself, if the size is less than the score the game ends.  
+A special thanks to:  
+-I.I.T. (Istituti Italiano di Tecnologia)  
+![IIT_icon](https://upload.wikimedia.org/wikipedia/it/b/bf/Iit_official_logo.png)  
+-Associazione Italiana Sclerosi multipla  
+![AISM_icon](https://www.aism.it/sites/default/files/logo_new.png)  
+  
 
 
 ## Aims of the project
