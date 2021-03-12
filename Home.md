@@ -70,11 +70,11 @@ And of course we have also improved the ability to work as a team.
   
 
 ## FAQ
-- How do I earn points? 
+- #### How do I earn points?  
 Eating the hotdogs that will increase the score by a number between 1 and 10 points.   
 
-- When is it lost?
+- #### When is it lost?  
 When you run into an obstacle that has more gym hours than the Dachshund's total score.  
 
-- How do you win? 
+- #### How do you win?  
 The game does not have a win condition.
