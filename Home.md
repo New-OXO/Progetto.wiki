@@ -12,11 +12,19 @@
 
 
 ## The project
-The video game consists in controlling a dachshund that automatically advances in the path during the whole game, the only directions that can be controlled are the movement to the right and to the left. The aim of the game is to try to eat as many hot dogs as possible in order to survive the hours of the gym. To destroy an obstacle the dachshund must have a size equal to or greater than the score that is marked on the obstacle itself, if the size is less than the score the game ends.   
-
+The video game consists in controlling a dachshund that automatically advances in the path during the whole game, the only directions that can be controlled are the movement to the right and to the left. The aim of the game is to try to eat as many hot dogs as possible in order to survive the hours of the gym. To destroy an obstacle the dachshund must have a size equal to or greater than the score that is marked on the obstacle itself, if the size is less than the score the game ends.  
+A special thanks to:  
+-I.I.T. (Istituto Italiano di Tecnologia)  
+![iit_icon](https://upload.wikimedia.org/wikipedia/it/b/bf/Iit_official_logo.png)  
+-Associazione Italiana Sclerosi Multipla  
+![AISM_icon](https://www.aism.it/sites/default/files/logo_new.png)  
+-Wondertech  
+![Wondertech_icon](http://www.wondertechweb.com/images/WONDERTECH_Logo_grande_trasp.png)
+  
 
 ## Aims of the project
 We decided to use Javascript in such a way that the video game was cross-platform and accessible to everyone through an internet connection.
+We thought of making the game fall into the category of "Stability limits" by making the player have to move to shift the dachshund.
 
 
 ## The team
@@ -49,19 +57,25 @@ During the first week we decided to focus more on the efficiency and completenes
 ![first_dev_img](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/first_idea.png)    
 
 During the second week we focused more on creating textures and researching sound effects and music.
-Towards the end of the week we completed testing the full video game and came up with this result:
+Towards the end of the week we completed testing the full video game and came up with this result:  
+![final_dev_img](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/final-dev-img.png)  
+![game_over_img](https://raw.githubusercontent.com/New-OXO/Progetto/main/images/game%20over.png)  
+[This is the game url](new-oxo.duckdns.org)    
     
 
 ## What have we learned?
-During this experience we have expanded our knowledge of JavaScript and we have learned to manage a fairly complex software project.    
+During this experience we have expanded our knowledge of JavaScript and we have learned to manage a fairly complex software project. 
+Furthermore, we have learned to work as a team by organizing the work among the various members.  
+We have learned how to design of a video game in all its aspects.  
+  
 
 
 ## FAQ
-- How do i earn points? 
+- #### How do i earn points?  
 Eating the hotdogs that will increase the score by a number between 1 and 10 points.   
 
-- When is it lost?
+- #### When is it lost?  
 When you run into an obstacle that has more gym hours than the Dachshund's total score.  
 
-- How do you win? 
+- #### How do you win?  
 The game does not have a win condition.
